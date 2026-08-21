@@ -1,3 +1,5 @@
+
+
 # FireRedASR-AED-ONNX
 
 本项目提供了 [FireRedASR-AED](https://github.com/FireRedTeam/FireRedASR) torch 模型转 onnx 模型的脚本，具有以下特性：
@@ -58,7 +60,7 @@ python test_onnx_model.py \
 
 使用 wenet 微调后，使用 `convert_wenet_ckpt_to_FireRedAED.py` 脚本将微调后的模型进行转换，然后就可以使用 `to-onnx.py` 将微调后的模型导出为 onnx 格式。
 ```bash
-python --wenet_model wenet_model --fireredaed_model fireredaed_model
+python convert_wenet_ckpt_to_FireRedAED.py --wenet_model wenet_model --fireredaed_model fireredaed_model
 ```
 
 
